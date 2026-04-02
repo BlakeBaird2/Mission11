@@ -223,6 +223,9 @@ function BookList() {
                   </span>
                 )}
               </button>
+              <button className="btn btn-outline-secondary btn-sm" onClick={() => navigate('/adminbooks')}>
+                🔧 Admin
+              </button>
               <button className="btn btn-primary" onClick={handleGoToCart}>
                 View Cart — ${totalPrice.toFixed(2)}
               </button>
